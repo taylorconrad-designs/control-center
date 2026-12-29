@@ -2,7 +2,7 @@
 
 A personal organizing app I designed and use every day. It holds my to-dos, calendar, journal, shopping lists and project workspaces in one place, on my phone and my computer.
 
-![Drawing of the Control Center home screen on a phone](home-screen.svg)
+<img src="home-screen.svg" width="320" alt="Drawing of the Control Center home screen on a phone">
 
 *A simple drawing of the home screen, with no personal data.*
 
