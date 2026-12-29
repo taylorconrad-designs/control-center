@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 640" font-family="Arial,sans-serif" font-weight="700">
+<rect width="390" height="640" rx="18" fill="#06120d"/><rect x="18" y="18" width="354" height="150" rx="14" fill="#0F1A24"/>
+<g font-size="10" fill="#fff" text-anchor="middle">
+<rect x="28" y="28" width="62" height="58" rx="8" fill="#A88A3C" stroke="#8c918f" stroke-width="2"/><text x="59" y="57" font-size="20">🏠</text><text x="59" y="76">Today</text>
+<rect x="96" y="28" width="62" height="58" rx="8" fill="#1C2830" stroke="#8c918f" stroke-width="2"/><text x="127" y="57" font-size="20">📅</text><text x="127" y="76">Calendar</text>
+<rect x="164" y="28" width="62" height="58" rx="8" fill="#1C2830" stroke="#8c918f" stroke-width="2"/><text x="195" y="57" font-size="20">📓</text><text x="195" y="76">Journal</text>
+<rect x="232" y="28" width="62" height="58" rx="8" fill="#1C2830" stroke="#8c918f" stroke-width="2"/><text x="263" y="57" font-size="20">✅</text><text x="263" y="76">To-dos</text>
+<rect x="300" y="28" width="62" height="58" rx="8" fill="#1C2830" stroke="#8c918f" stroke-width="2"/><text x="331" y="57" font-size="20">🧴</text><text x="331" y="76">Skin</text>
+<rect x="28" y="94" width="62" height="58" rx="8" fill="#1C2830" stroke="#8c918f" stroke-width="2"/><text x="59" y="123" font-size="20">🌿</text><text x="59" y="142">Plants</text>
+<rect x="96" y="94" width="62" height="58" rx="8" fill="#1C2830" stroke="#8c918f" stroke-width="2"/><text x="127" y="123" font-size="20">🗂️</text><text x="127" y="142">Cards</text>
+<rect x="164" y="94" width="62" height="58" rx="8" fill="#1C2830" stroke="#8c918f" stroke-width="2"/><text x="195" y="123" font-size="20">⚙️</text><text x="195" y="142">Operations</text>
+<rect x="232" y="94" width="62" height="58" rx="8" fill="#1C2830" stroke="#8c918f" stroke-width="2"/><text x="263" y="123" font-size="20">🖼️</text><text x="263" y="142">Gallery</text>
+</g>
+<rect x="18" y="184" width="354" height="66" rx="16" fill="#CC2020"/>
+<text x="34" y="223" font-size="16" fill="#fff">NEEDS YOU MOST: water the plants</text>
+<rect x="18" y="266" width="170" height="98" rx="16" fill="#FFD84D"/>
+<text x="34" y="302" font-size="26">👕</text>
+<text x="34" y="326" font-size="16" fill="#0F1A24">SHOP DESK</text>
+<text x="34" y="346" font-size="11.5" font-weight="400" fill="#0F1A24">make a shirt, step by step</text>
+<rect x="202" y="266" width="170" height="98" rx="16" fill="#C026D3"/>
+<text x="218" y="302" font-size="26">🎬</text>
+<text x="218" y="326" font-size="15" fill="#fff">MEDIA WORKSHOP</text>
+<text x="218" y="346" font-size="11.5" font-weight="400" fill="#fff">make a video, step by step</text>
+<rect x="18" y="380" width="354" height="98" rx="16" fill="#2B0F2D"/>
+<text x="34" y="416" font-size="26">🏮</text>
+<text x="34" y="440" font-size="16" fill="#FFC9A3">THE LANTERN ROOM</text>
+<text x="34" y="460" font-size="11.5" font-weight="400" fill="#FFC9A3">build a poem, step by step</text>
+<rect x="18" y="494" width="354" height="54" rx="16" fill="#2563EB"/>
+<text x="34" y="527" font-size="18" fill="#fff">🛍️ Shopping list</text>
+<rect x="18" y="564" width="354" height="54" rx="16" fill="#FF8A1F"/>
+<text x="34" y="597" font-size="18" fill="#0F1A24">📬 Daily email update</text>
+</svg>
